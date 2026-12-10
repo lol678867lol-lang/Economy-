@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "donutmod",
+  "version": "${version}",
+  "name": "Best Server Economy",
+  "description": "DonutSMP-Style Wirtschaft: /sell, Orders, Auktionshaus, Spawner, Shard-Werkzeuge.",
+  "authors": ["User"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.donutmod.fabric.DonutMod"],
+    "client": ["de.donutmod.fabric.DonutModClient"]
+  },
+  "accessWidener": "donutmod.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
